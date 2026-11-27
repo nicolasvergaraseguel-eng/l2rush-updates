@@ -40,6 +40,7 @@ jobs:
           if [ -f index.html ]; then cp index.html _site/index.html; fi
           if [ -f news.json ]; then cp news.json _site/news.json; fi
           if [ -f patch_notes.json ]; then cp patch_notes.json _site/patch_notes.json; fi
+          if [ -f download.html ]; then cp download.html _site/download.html; fi
           touch _site/.nojekyll
           VERSION="SEASON1-${GITHUB_SHA:0:12}"
           python scripts/build_manifest.py --source files --output _site/manifest.json --version "$VERSION"
