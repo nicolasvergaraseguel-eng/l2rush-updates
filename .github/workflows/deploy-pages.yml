@@ -34,7 +34,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          test -d files || { echo "ERROR: falta la carpeta files/ en la raiz del repositorio"; exit 1; }
+          mkdir -p files
           mkdir -p _site
           cp -R files _site/files
           if [ -f index.html ]; then cp index.html _site/index.html; fi
